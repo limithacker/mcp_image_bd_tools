@@ -1,0 +1,22 @@
+# 项目文档（非代码）
+plan.md
+prompt.txt
+
+# Reasonix 配置
+.reasonix/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 构建输出
+dist/
+node_modules/
+
+# 测试下载目录（仅示例，一般忽略）
+test_downloads/

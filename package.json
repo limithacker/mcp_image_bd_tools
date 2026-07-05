@@ -1,0 +1,32 @@
+{
+  "name": "mcp-image-bd",
+  "version": "1.0.0",
+  "description": "百度图片搜索 MCP Server - 搜索、下载、格式转换一体化",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "axios": "^1.7.9",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  },
+  "keywords": [
+    "baidu",
+    "image-search",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "allowScripts": {
+    "sharp@0.33.5": true
+  }
+}
