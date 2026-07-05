@@ -4,6 +4,7 @@ prompt.txt
 
 # Reasonix 配置
 .reasonix/
+reasonix.toml
 
 # IDE 配置
 .vscode/
